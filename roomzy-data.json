@@ -1,0 +1,493 @@
+{
+  "updatedAt": 1798266600000,
+  "brand": {
+    "name": "ROOMZY",
+    "subtitle": "ROOM RENT • PG SERVICES",
+    "logo": "",
+    "parentUnit": "AKS HOME CONNECT",
+    "parentVenture": "An AKS EMPIRE Venture",
+    "heroBadge": "AKS HOME CONNECT • Govindgarh & Rewa (M.P.)",
+    "heroTitleLine1": "Verified Rooms & PGs,",
+    "heroTitleHighlight": "Hassle-Free Living.",
+    "heroSubtext": "Safe, clean, and budget-friendly single rooms, boys & girls PGs, and 1 BHK flats exclusively in Govindgarh & Rewa (M.P.) — curated for students and working professionals with zero hidden hassle.",
+    "heroTitleHi1": "सत्यापित रूम और पीजी,",
+    "heroTitleHiHighlight": "आरामदायक और सुरक्षित निवास।",
+    "heroSubtextHi": "गोविंदगढ़ और रीवा (म.प्र.) में छात्रों और वर्किंग प्रोफेशनल्स के लिए सुरक्षित, साफ-सुथरे सिंगल रूम, बॉयज व गर्ल्स पीजी और 1 BHK फ्लैट्स — बिना किसी छुपे चार्ज के।",
+    "openHour": 10,
+    "closeHour": 18,
+    "hoursLabel": "10:00 AM – 6:00 PM",
+    "metrics": [
+      {
+        "value": "100%",
+        "label": "Verified Owners & Rooms",
+        "accent": "white"
+      },
+      {
+        "value": "Zero",
+        "label": "Hidden Charges",
+        "accent": "teal"
+      },
+      {
+        "value": "Same-Day",
+        "label": "Free Property Visit",
+        "accent": "gold"
+      },
+      {
+        "value": "Govindgarh",
+        "label": "& Rewa Local Focus",
+        "accent": "white"
+      }
+    ]
+  },
+  "menu": [
+    {
+      "label": "Rooms & PGs",
+      "href": "#listings",
+      "visible": true
+    },
+    {
+      "label": "Facilities",
+      "href": "#facilities",
+      "visible": true
+    },
+    {
+      "label": "Calculator",
+      "href": "#calculator",
+      "visible": true
+    },
+    {
+      "label": "Checklist",
+      "href": "#checklist",
+      "visible": true
+    },
+    {
+      "label": "How It Works",
+      "href": "#how-it-works",
+      "visible": true
+    },
+    {
+      "label": "Contact",
+      "href": "#contact",
+      "visible": true
+    }
+  ],
+  "rates": {
+    "tiffinMonthly": 2200,
+    "utilityMonthly": 400,
+    "wifiMonthly": 300,
+    "minRentSlider": 2000,
+    "maxRentSlider": 10000,
+    "defaultRentSlider": 4500,
+    "categories": [
+      "Single Room",
+      "Boys PG",
+      "Girls PG",
+      "1 BHK / Flat",
+      "Shared Room"
+    ],
+    "mustHaveAmenities": [
+      "Wi-Fi",
+      "Meals",
+      "AC",
+      "Power Backup",
+      "CCTV"
+    ],
+    "landmarks": [
+      "Main Market",
+      "College Road",
+      "Bus Stand",
+      "Civil Lines",
+      "Fort Road",
+      "New Colony"
+    ]
+  },
+  "properties": [
+    {
+      "id": 1,
+      "title": "Sunrise Furnished Single Room",
+      "category": "Single Room",
+      "landmark": "Main Market",
+      "location": "Near Main Market, Govindgarh, Rewa",
+      "price": 3200,
+      "depositAmount": 3200,
+      "deposit": "₹3,200 (1 Month)",
+      "idealFor": "Students & Working Pros",
+      "genderTag": "All Welcome",
+      "availability": "Available Now",
+      "amenities": [
+        "Attached Bath",
+        "Bed & Study Table",
+        "RO Water",
+        "24x7 Water"
+      ],
+      "description": "Bright, well-ventilated furnished single room with separate electricity sub-meter, study desk, and peaceful neighborhood.",
+      "photos": [
+        {
+          "url": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80",
+          "label": "Bedroom View"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80",
+          "label": "Clean Attached Bath"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=80",
+          "label": "Study & Sunlight"
+        },
+        {
+          "url": "",
+          "label": "Extra View"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "AKS Scholars Boys PG",
+      "category": "Boys PG",
+      "landmark": "College Road",
+      "location": "College Road, Govindgarh, Rewa",
+      "price": 4500,
+      "depositAmount": 2000,
+      "deposit": "₹2,000",
+      "idealFor": "Male Students",
+      "genderTag": "Boys Only",
+      "availability": "Only 2 Beds Left",
+      "amenities": [
+        "Home-Style Meals",
+        "High-Speed Wi-Fi",
+        "Power Backup",
+        "CCTV Security"
+      ],
+      "description": "Clean twin-sharing PG for college and competitive exam students with freshly cooked meals, study environment, and CCTV.",
+      "photos": [
+        {
+          "url": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=800&q=80",
+          "label": "Twin Sharing Room"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80",
+          "label": "Study Area"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=800&q=80",
+          "label": "Washroom & Hygiene"
+        },
+        {
+          "url": "",
+          "label": "Extra View"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Shanti Safe Girls PG",
+      "category": "Girls PG",
+      "landmark": "Civil Lines",
+      "location": "Civil Lines Road, Govindgarh, Rewa",
+      "price": 4800,
+      "depositAmount": 2500,
+      "deposit": "₹2,500",
+      "idealFor": "Female Students & Working Women",
+      "genderTag": "Girls Only",
+      "availability": "Only 1 Bed Left",
+      "amenities": [
+        "Female Warden",
+        "CCTV & Biometric",
+        "Meals Included",
+        "Wi-Fi & RO"
+      ],
+      "description": "Secure, family-managed girls PG with hygienic dining, spacious airy rooms, inverter backup, and round-the-clock security.",
+      "photos": [
+        {
+          "url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80",
+          "label": "Airy PG Room"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80",
+          "label": "Hygienic Dining"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=80",
+          "label": "Secure Premises"
+        },
+        {
+          "url": "",
+          "label": "Extra View"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Lakeview Independent 1 BHK Flat",
+      "category": "1 BHK / Flat",
+      "landmark": "Fort Road",
+      "location": "Near Govindgarh Fort Road, Rewa",
+      "price": 6500,
+      "depositAmount": 6500,
+      "deposit": "₹6,500 (1 Month)",
+      "idealFor": "Working Professionals / Small Family",
+      "genderTag": "Family / Pro",
+      "availability": "Available Now",
+      "amenities": [
+        "Modular Kitchen",
+        "Balcony",
+        "Two-Wheeler Parking",
+        "Separate Meter"
+      ],
+      "description": "Spacious independent 1 BHK with hall, bedroom, kitchen, and private balcony. Great ventilation and easy transport access.",
+      "photos": [
+        {
+          "url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80",
+          "label": "Living Hall"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=80",
+          "label": "Kitchen Space"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=800&q=80",
+          "label": "Bedroom & Balcony"
+        },
+        {
+          "url": "",
+          "label": "Extra View"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Budget Twin Shared Room",
+      "category": "Shared Room",
+      "landmark": "Bus Stand",
+      "location": "Bus Stand Area, Govindgarh, Rewa",
+      "price": 2400,
+      "depositAmount": 1500,
+      "deposit": "₹1,500",
+      "idealFor": "Students on Budget",
+      "genderTag": "Boys Only",
+      "availability": "Available Now",
+      "amenities": [
+        "2 Single Beds",
+        "Ceiling Fan & Cooler Point",
+        "RO Water",
+        "Bike Parking"
+      ],
+      "description": "Affordable shared accommodation just 3 minutes from main bus stand. Clean washrooms and supportive landlord.",
+      "photos": [
+        {
+          "url": "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80",
+          "label": "Twin Beds Setup"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80",
+          "label": "Clean Washroom"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
+          "label": "Ventilation & Window"
+        },
+        {
+          "url": "",
+          "label": "Extra View"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Executive AC Single Studio",
+      "category": "Single Room",
+      "landmark": "New Colony",
+      "location": "New Colony, Govindgarh, Rewa",
+      "price": 5500,
+      "depositAmount": 5500,
+      "deposit": "₹5,500",
+      "idealFor": "Working Professionals",
+      "genderTag": "Working Pros",
+      "availability": "Filling Fast",
+      "amenities": [
+        "AC & Wardrobe",
+        "High-Speed Wi-Fi",
+        "Power Backup",
+        "Attached Kitchenette"
+      ],
+      "description": "Modern executive studio room designed for bankers, teachers, and professionals seeking quiet comfort and privacy.",
+      "photos": [
+        {
+          "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80",
+          "label": "AC Studio Room"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=80",
+          "label": "Wardrobe & Desk"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=800&q=80",
+          "label": "Modern Bath"
+        },
+        {
+          "url": "",
+          "label": "Extra View"
+        }
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "title": "100% Verified Listings",
+      "description": "We inspect every room, bathroom, water supply, and security lock in Govindgarh & Rewa before listing.",
+      "color": "navy",
+      "icon": "shield"
+    },
+    {
+      "title": "Wi-Fi & Power Backup",
+      "description": "Study-ready rooms with high-speed internet options, inverter backup, and RO drinking water.",
+      "color": "teal",
+      "icon": "wifi"
+    },
+    {
+      "title": "Transparent Monthly Rent",
+      "description": "Clear monthly rent, security deposit, and electricity meter terms upfront with no surprises.",
+      "color": "gold",
+      "icon": "rupee"
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Shortlist Your Room",
+      "description": "Browse verified rooms & PGs in Govindgarh & Rewa by budget, category, and facilities.",
+      "color": "navy"
+    },
+    {
+      "num": "02",
+      "title": "Book a Free Visit",
+      "description": "Tap WhatsApp to schedule a same-day guided visit with our local Govindgarh & Rewa team.",
+      "color": "teal"
+    },
+    {
+      "num": "03",
+      "title": "Verify & Shift Easily",
+      "description": "Complete quick ID verification, sign simple terms, and move into your new space.",
+      "color": "gold"
+    }
+  ],
+  "ownerBanner": {
+    "badge": "AKS HOME CONNECT • Property Partners",
+    "title": "Have a Vacant Room, PG, or Flat in Govindgarh or Rewa?",
+    "description": "List your property with ROOMZY and get verified student & working professional tenants quickly without hassle.",
+    "btnText": "List Your Property Free"
+  },
+  "checklist": [
+    {
+      "num": "01",
+      "title": "Valid Govt. ID Proof",
+      "description": "Original & 1 photocopy of valid Government Photo ID for tenant verification.",
+      "color": "navy"
+    },
+    {
+      "num": "02",
+      "title": "College / Office ID",
+      "description": "Student Admission Slip / College ID or Job Offer / Office ID card for priority PG allocation.",
+      "color": "teal"
+    },
+    {
+      "num": "03",
+      "title": "2 Passport Photos",
+      "description": "Recent passport-size photographs along with an emergency parent or guardian contact number.",
+      "color": "gold"
+    },
+    {
+      "num": "04",
+      "title": "Roomzy Verification",
+      "description": "Our local Govindgarh & Rewa team assists with transparent rent terms, meter reading check, and verification.",
+      "color": "emerald"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Where does ROOMZY provide room & PG services?",
+      "a": "ROOMZY currently serves Govindgarh and Rewa (Madhya Pradesh) exclusively — covering College Road, Main Market, Bus Stand, Civil Lines, Fort Road, New Colony, and nearby Rewa localities."
+    },
+    {
+      "q": "What documents are required to shift into a Room or PG?",
+      "a": "You only need a valid Government Photo ID, 2 passport-size photos, and a Student College ID or Job ID (if applicable) for quick police & owner verification."
+    },
+    {
+      "q": "Is the property visit really free?",
+      "a": "Yes! Scheduling a guided visit with our Govindgarh & Rewa team is completely free. You can inspect the room, water supply, and neighborhood before making any payment."
+    },
+    {
+      "q": "How is the security deposit handled?",
+      "a": "Security deposits are transparently stated on every listing (typically ₹1,500 to 1 month's rent) and are refundable at move-out after standard notice and electricity settlement."
+    },
+    {
+      "q": "Are Girls PGs safe for outstation students?",
+      "a": "All Girls PG listings under AKS HOME CONNECT are family-managed or have dedicated female wardens, CCTV surveillance, and strict visitor guidelines for complete peace of mind."
+    }
+  ],
+  "units": [
+    {
+      "name": "AKS EMPIRE",
+      "subtitle": "Main Parent Hub",
+      "icon": "empire",
+      "link": "https://aksempires.github.io/Aks/"
+    },
+    {
+      "name": "SOLVIA",
+      "subtitle": "Online & Finance",
+      "icon": "solvia",
+      "link": "https://aksempires.github.io/Solvia/"
+    },
+    {
+      "name": "KREON",
+      "subtitle": "Web & Mobile Tech",
+      "icon": "kreon",
+      "link": "https://aksempires.github.io/Kreon/"
+    },
+    {
+      "name": "ARTHAM",
+      "subtitle": "Insurance & Loans",
+      "icon": "artham",
+      "link": "https://aksempires.github.io/Artham/"
+    },
+    {
+      "name": "SAFAR",
+      "subtitle": "Travel & Cabs",
+      "icon": "safar",
+      "link": "https://aksempires.github.io/Safar/"
+    },
+    {
+      "name": "HOMECRAFT",
+      "subtitle": "Home & Interiors",
+      "icon": "homecraft",
+      "link": "https://aksempires.github.io/Homecraft/"
+    }
+  ],
+  "contact": {
+    "whatsapp": "917804872610",
+    "phoneDisplay": "+91 78048 72610",
+    "email": "empiresaks@gmail.com",
+    "location": "Govindgarh & Rewa, Madhya Pradesh",
+    "mapUrl": "https://maps.google.com/?q=Govindgarh,Rewa,Madhya+Pradesh",
+    "hoursNote": "24×7 Online • Visits & Calls: 10:00 AM – 6:00 PM (Mon–Sat, Sunday Off)",
+    "domainText": "aksempire.com",
+    "domainUrl": "https://aksempires.github.io/Aks/",
+    "footerAbout": "AKS HOME CONNECT | An AKS EMPIRE Venture. Your trusted destination in Govindgarh & Rewa (M.P.) for verified single rooms, boys & girls PGs, and budget-friendly 1 BHK flats.",
+    "footerCopyright": "© 2026 ROOMZY — AKS HOME CONNECT | An AKS EMPIRE Venture. All Rights Reserved.",
+    "socialTitle": "CONNECT WITH AKS EMPIRE",
+    "socials": {
+      "instagram": "https://www.instagram.com/aks_empires?gwpx=MWc4aGs0NW8wc2VoYg==",
+      "facebook": "https://www.facebook.com/share/1FHucmRz3Z/",
+      "youtube": "https://www.youtube.com/channel/UC1mTWSUuj5QJGnz1FOPQQjw",
+      "telegram": "https://t.me/aks_empires",
+      "x": ""
+    }
+  },
+  "assistant": {
+    "enabled": true,
+    "name": "Ask Aksa",
+    "subtitle": "AKS EMPIRE • Roomzy Stay Assistant",
+    "greetingEn": "Namaste! I'm Aksa from AKS EMPIRE. Looking for a verified Single Room, Boys/Girls PG, or 1 BHK Flat in Govindgarh or Rewa?",
+    "greetingHi": "नमस्ते! मैं अक्सा (AKS EMPIRE) हूँ। क्या आप गोविंदगढ़ या रीवा में सत्यापित सिंगल रूम, बॉयज/गर्ल्स पीजी या 1 BHK फ्लैट खोज रहे हैं?"
+  }
+}
